@@ -15,12 +15,13 @@ permalink: /the-under-school/level-1
 Beneath Fürestveil University are the ruins of the former school castle that fell 300 years ago in the Great War. The current school has been built on top of the ruins, but remnants of the former school, known as the "Under-School", lie below, partially intact. Brave students and adventurers alike visit the Under-School to uncover the mysteries of this 1000-year-old institution, and to fill their pockets with relics and treasure as a rite of passage. Occasionally, they return with pockets full of gold and stories to tell.
 
 ---
+
 ### Hooks
 #### The Demon of Fürestveil
 A horrific demon stalks the halls of Fürestveil University at night, liquefying students with a single gaze and devouring their innards. Headmaster Sterling has offered the party 5000gp to expunge the demon from the school. Rumor has it that the demon is tethered to a cursed piece of alchemy equipment, an *alembic*, which lies [somewhere](#25-alchemy-lab) in the Under-School.
 
 ##### The (Secret) Cause of the Demon
-Professor Chives, the [alchemy professor](#professor-chives---lv-5-m-u), had a beloved pet cat named Samson, who recently died of natural causes. Unbeknownst to anyone, he desperately attempted to revive Samson by patching his failed organs with cockroach stem cells, thus creating a terrible abomination (see [Samson](#8-samson)). Professor Chives now works tirelessly on a cure for Samson and sneaks into the former alchemy lab in the Under-School to work in privacy and to take care of Samson, whom he has hidden there (**Area 8**). Little does he know that the old alchemy equipment is cursed, and his use of the equipment unknowingly released a terrible demon that stalks the school corridors at night<!-- ([[Demon#The Cause of the Curse|The Cause of the Curse]]) -->.
+Professor Chives, the [alchemy professor](#professor-chives---lv-5-m-u), had a beloved pet cat named Samson, who recently died of natural causes. Unbeknownst to anyone, he desperately attempted to revive Samson by patching his failed organs with cockroach stem cells, thus creating a terrible abomination (see [Samson](#8-samson)). Professor Chives now works tirelessly on a cure for Samson and sneaks into the former alchemy lab in the Under-School to work in privacy and to take care of Samson, whom he has hidden there (**Area 8**). Little does he know that the old alchemy equipment is cursed, and his use of the equipment unknowingly released a terrible demon that stalks the school corridors at night.
 
 #### Other Hooks
 Alternatively, GM may use the following ideas as a starting point to get their players interested in exploring the Under-School:
@@ -29,17 +30,18 @@ Alternatively, GM may use the following ideas as a starting point to get their p
 - At the behest of a living descendant, the party must bring a memento to their ancestor's ghost in the Under-School. The memento will bring the spirit to rest.
 
 ---
+
 ### Factions
 #### The Pixies
 Relatively peaceful winged folk who have made their home in the Under-School. Although non-violent, they will seek to drive out the Cellar Rats (see below) due to several past attempts to harm them and their home. The pixies are neutral toward the party unless the party is seen alongside the Cellar Rats. They will work with the party to drive out the miscreants and achieve total peace, so they can joyously carry out their lives of harmless mischief, music, and laughter.
 
 #### The Cellar Rats
 Read about The Cellar Rats [here]({% link factions/cellar-rats.md %}).
-
 #### Ghosts of the Past
 The first level of the Under-School is inhabited by several ghosts. These students and faculty fell victim to the Great War hundreds of years ago, and most are unaware that they have long been dead, continuing to carry out their daily lives as usual. Clever parties may bargain for their help with various tasks. Attempting to reveal the truth, that centuries have passed and they are long deceased, will almost certainly provoke confusion and hostility unless great care is taken.
 
 ---
+
 ### Rumors
 
 | 1d6 | Rumors                                                                                                                                    |
@@ -61,10 +63,10 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 | ---- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1    | The tantalizing aroma of spring flowers suddenly fills the air.                                                                                                                                      |
 | 2    | A stream of water begins gushing from a tiny hole in the wall.                                                                                                                                       |
-| 3    | The crumbling of stone can be heard echoing in the distance.                                                                                                                                |
+| 3    | The crumbling of stone can be heard echoing in the distance.                                                                                                                                         |
 | 4    | Rubble and dust fall from the ceiling. Save against poison or spend the next turn wheezing.                                                                                                          |
 | 5    | Roll 1d6:<br>1-3: [The Cellar Rats]({% link factions/cellar-rats.md %}) scavenging for treasure off dead student corpses.<br>4-6: 1d4 students (as lv. 1 adventurers) looking for treasure.                  |
-| 6    | 3d6 ***[Pixies](#the-pixies)*** begin tailing and playing harmless pranks on the party.                                                                                                                     |
+| 6    | 3d6 ***[Pixies](#the-pixies)*** begin tailing and playing harmless pranks on the party.                                                                                                            |
 | 7    | Roll 1d6:<br>1-4: 2d4 ***[Giant Rats](#giant-rats)*** eating a corpse.<br>5-6: 1d6+1 ***[Wererats](#wererats)*** looking for recruits to join [The Moonlight Fellowship]({% link factions/overview.md %}#the-moonlight-fellowship). |
 | 8    | 2d4 ***[Inside-out Snakes](#inside-out-snakes)*** looking for fresh meat.                                                                                                                                             |
 | 9    | 1d4+2 patrolling ***[Skeleton Guards](#skeleton-guards)*** attack on sight.                                                                                                                                         |
@@ -72,15 +74,14 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 
 {: .statblock }
 > #### Ghost Guards
->
->Wearing dark green padded gambesons. Wield swords. Sworn to their duty of glorified hall monitor and ensuring the safety of the school, they will attempt to drive all non-faculty and non-students from the Under-School. See [Ghosts of the Past](#ghosts-of-the-past).
->
-> **Hit Dice:** 4***** **Armor:** 3 [16] **To-hit:** 16 [+3]<br> 
-> **Attack:** 1 x sword (1d6) or touch (energy drain)<br> 
-> **Move:** 120’ (40’) / 180' (60') flying<br> 
-> **Saves:** D10 W11 P12 B13 S14<br> 
-> **Morale:** 12 **Alignment:** Neutral **XP:** 275<br> 
->
+> Wearing dark green padded gambesons. Wield swords. Sworn to their duty of glorified hall monitor and ensuring the safety of the school, they will attempt to drive all non-faculty and non-students from the Under-School. See [Ghosts of the Past](#ghosts-of-the-past).
+> 
+> **Hit Dice:** 4\*\*\*\*\* **Armor:** 3 [16] **To-hit:** 16 [+3]<br>
+> **Attack:** 1 x sword (1d6) or touch (energy drain)<br>
+> **Move:** 120’ (40’) / 180' (60') flying<br>
+> **Saves:** D10 W11 P12 B13 S14<br>
+> **Morale:** 12 **Alignment:** Neutral **XP:** 275
+> 
 > - **Undead attributes:** completely *silent* until attacking. *Immunity*: spells that harm living creatures like poison or acid, and spells affecting the brain, such as sleep, charm, or illusions.
 > - **Immunity:** non-magical weapons. Can only be harmed by magic (magical weapons included) or silver.
 > - **Half damage:** from silvered weapons.
@@ -91,13 +92,13 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 {: .statblock }
 > #### Giant Rats
 > Fat. Gnawing. Hungry.
-> 
-> **Hit Dice:** 1/2 **Armor:** 8 [11] **To-hit:** 19 [0] <br>
-> **Attack:** 1 × bite (1d4 + infection) <br>
-> **Move:** 120’ (40’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 7 **Alignment:** Neutral **XP:** 5 <br>
-> 
+>
+> **Hit Dice:** 1/2 **Armor:** 8 [11] **To-hit:** 19 [0]<br>
+> **Attack:** 1 × bite (1d4 + infection)<br>
+> **Move:** 120’ (40’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 7 **Alignment:** Neutral **XP:** 5
+>
 > - **Infection:** chance for infection if bitten: 1/6 (save against poison or become infected). If infected, there is a 1/4 chance of dying in 1d6 days or requiring a month of rest to recover from illness.
 > - **Fears fire:** flees unless summoned by a leader (such as Wererat).
 
@@ -105,17 +106,17 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 
 {: .statblock }
 > #### Wererats
-> Humans who can change into half-human, half-rat form. Typically wield short swords or crossbows.<!-- See [[Lycanthropy]]. --> Most wererats will be members of [The Moonlight Fellowship]({% link factions/overview.md %}#the-moonlight-fellowship). <br>
-> 
-> **Hit Dice:** 3* **Armor:** 6 [13] / 9 [10] (human form) **To-hit:** 17 [+2] <br>
-> **Attack:** 1 × bite (1d4 + curse) or 1 × dagger/crossbow (1d6) or 1 x *Summon* <br>
-> **Move:** 120’ (40’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 9 **Alignment:** Chaotic **XP:** 50 <br>
-> 
+> Humans who can change into half-human, half-rat form. Typically wield short swords or crossbows. Most wererats will be members of [The Moonlight Fellowship]({% link factions/overview.md %}#the-moonlight-fellowship).
+>
+> **Hit Dice:** 3* **Armor:** 6 [13] / 9 [10] (human form) **To-hit:** 17 [+2]<br>
+> **Attack:** 1 × bite (1d4 + curse) or 1 × dagger/crossbow (1d6) or 1 x *Summon*<br>
+> **Move:** 120’ (40’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 9 **Alignment:** Chaotic **XP:** 50
+>
 > - **Immunity:** non-magical weapons. Can only be harmed by magic (magical weapons included) or silver.
 > - **Summon:** can summon 1d2 [Giant Rats](#giant-rats) (arrive in 1d4 rounds).
-> - **Curse:** if half or more hit points are lost from the bite, wererat lycanthropy will be contracted.<!-- See [[Lycanthropy]] for more information. --> 
+> - **Curse:** if half or more hit points are lost from the bite, wererat lycanthropy will be contracted.
 
 ---
 
@@ -166,16 +167,16 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 
 ‣ **Investigating the vines:** discover a concealed wooden door.
 
-{: .statblock}
+{: .statblock }
 > #### Undead Goldfish (Swarm)
-> Glazed over eyes, pale, rotten flesh, bones protruding. Around 20 fish per shoal. <br>
-> 
-> **Hit Dice:** 1 (per swarm) **Armor:** 5 [14] **To-hit**: 19 [0] <br>
-> **Attack:** 1 × bite (3d4 + skin rot) <br>
-> **Move**: 120’ (40’) swim <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale**: 12 **Alignment:** Chaotic **XP:** 16 <br>
-> 
+> Glazed over eyes, pale, rotten flesh, bones protruding. Around 20 fish per shoal.
+>
+> **Hit Dice:** 1 (per swarm) **Armor:** 5 [14] **To-hit:** 19 [0]<br>
+> **Attack:** 1 × bite (3d4 + skin rot)<br>
+> **Move:** 120’ (40’) swim<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 12 **Alignment:** Chaotic **XP:** 16
+>
 > - **Bite:** automatic hit (no attack roll). Save against breath for 1/2 damage.
 > - **Skin rot:** if bitten, necrotic rot sets in. Cannot be healed by magic, and healing through rest takes 10x longer. The disease can only be cured through magical means.
 
@@ -200,13 +201,13 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 {: .statblock }
 > #### Giant Spider
 >  3' long. Dwells in the darkness, waiting for unsuspecting prey.
-> 
-> **Hit Dice:** 2* **Armor:** 8 [11] **To-hit:** 18 [+1] <br>
-> **Attack:** 1 × bite (1d6 + poison) <br>
-> **Move:** 120’ (40’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 8 **Alignment:** Neutral **XP:** 25 <br>
-> 
+>
+> **Hit Dice:** 2* **Armor:** 8 [11] **To-hit:** 18 [+1]<br>
+> **Attack:** 1 × bite (1d6 + poison)<br>
+> **Move:** 120’ (40’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 8 **Alignment:** Neutral **XP:** 25
+>
 > - **Venom:** save against poison (with a +2 bonus) or die in 1d4 turns.
 > - **Web:** STR or DEX check to escape if stuck.
 
@@ -235,13 +236,13 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 {: .statblock }
 > #### Thorny Bush
 > Thorny. Bushy. Evil.
-> 
-> **Hit Dice:** 1 **Armor:** 9 [10] **To-hit:** 19 [0] <br>
-> **Attack:** 2 x tentacle (1d4 + strangle) <br>
-> **Move:** immobile <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 12 **Alignment:** Chaotic **XP:** 13 <br>
-> 
+>
+> **Hit Dice:** 1 **Armor:** 9 [10] **To-hit:** 19 [0]<br>
+> **Attack:** 2 x tentacle (1d4 + strangle)<br>
+> **Move:** immobile<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 12 **Alignment:** Chaotic **XP:** 13
+>
 > - **Thorny Bush:** *Hit Dice:* 1. Hits against it land automatically (no attack roll required). **Tentacles:** *Hit Dice:* 1 *Armor:* 7 [12]
 > - **Strangle:** tentacle wraps around neck (save against paralysis to avoid). If strangled, die in 2d4 rounds unless the tentacles are severed or the plant is destroyed. Tentacles are severed automatically on hit.
 
@@ -260,7 +261,9 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 
 ‣ **Searching the wine casks:** most are empty. One has a removable faceplate and contains stolen treasure inside: a silver choker with a woman's face engraved on it (75gp), a diamond-encrusted golden belt buckle (230gp), a false eye made from clear quartz(150gp), 500gp, 450sp, and 150cp.
 
-‣ **Investigating the curtain:** hides a crumbled stone stairway leading up to The Hungry Scholar. **Note:** "The Hungry Scholar" refers to the university tavern. Its description [is under construction]({% link The Campus/index.md %}) along with the rest of the Fürestveil campus.
+‣ **Investigating the curtain:** hides a crumbled stone stairway leading up to The Hungry Scholar.
+
+**Note:** "The Hungry Scholar" refers to the university tavern. Its description [is under construction]({% link The Campus/index.md %}) along with the rest of the Fürestveil campus.
 
 ---
 
@@ -282,18 +285,18 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 - ***North:*** **stone door** (relief carving of an open book with the dwarven word for "power" on the page).
 - ***South:*** **stone door** (completely charred black).
 
-‣ **Searching the corpses:** find 2 silver daggers, a tiny golden halfling sword lined with emeralds (500gp), a pouch of moonstone (<!--enough to power school wards for 1 month, -->worth 600gp total), 2 *Purple Honey Potions* (heal 1d4), a *Sleep Potion*, 250gp, and 75sp.
+‣ **Searching the corpses:** find 2 silver daggers, a tiny golden halfling sword lined with emeralds (500gp), a pouch of moonstone (worth 600gp total), 2 *Purple Honey Potions* (heal 1d4), a *Sleep Potion*, 250gp, and 75sp.
 
 {: .statblock }
 > #### Samson
 > A grotesque, 6-foot-tall cockroach body with the head of a cat. Breathes fire. It was once a normal cat, but a half-succeeded resurrection attempt by Professor Chives mutated it into an abomination (see [The (Secret) Cause of the Demon](#the-secret-cause-of-the-demon)).
-> 
-> **Hit Dice:** 3* **Armor:** 5 [14] **To-hit:** 17 [+2] <br>
-> **Attack:** 2 × claw (1d3),  1 × bite (1d6) or 1 × breath (2d4) <br>
-> **Move:** 120’ (40’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 9 **Alignment:** Chaotic **XP:** 50 <br>
-> 
+>
+> **Hit Dice:** 3* **Armor:** 5 [14] **To-hit:** 17 [+2]<br>
+> **Attack:** 2 × claw (1d3),  1 × bite (1d6) or 1 × breath (2d4)<br>
+> **Move:** 120’ (40’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 9 **Alignment:** Chaotic **XP:** 50
+>
 > - **Attack pattern:** 50% chance of breath attack instead of bite.
 > - **Fire breath:** projects fire in the shape of a cone (30' long and 10' wide at the end). Save against breath for half damage.
 
@@ -325,7 +328,6 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 ‣ **Removing candles from the room:** the enchantment disappears from the removed candle.
 
 ---
-
 ### 11. Drawing Room
 *Smell of moldy cotton and wooden furniture.*
 - **Lounge chairs** (appear once very comfortable and luxurious, now rotten and dilapidated).
@@ -393,9 +395,9 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 
 ‣ **Searching the tomes:** find a book of loose notes with a leather cover bound together with string. Cast as an M-U scroll: Invisibility of 10' Radius, Light (Darkness), Dispel Magic, Growth of Plants, and a scroll containing Snake Charm, and Remove Curse (Curse).
 
-‣ **The corpse:** is a cultist. Wears a fake golden skull ring with painted-in blood under the eyes (worthless). <!-- Carries a notebook. -->
+‣ **The corpse:** is a cultist. Wears a fake golden skull ring with painted-in blood under the eyes (worthless).
 
-<!-- ‣ **The Cultist's Notebook:** dark arcane symbols and detailed notes on unsealing The Founder (lich) from his tomb. Reads like an M-U scroll. Cast on the Founder's tomb in the cemetery to break the magical seal and release him. -->
+
 
 ---
 
@@ -464,13 +466,13 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 {: .statblock }
 > #### Skeleton Guards
 > Dressed in rotten, dark green padded gambesons.
-> 
-> **Hit Dice:** 1 **Armor:** 6 [13] **To-hit:** 19 [0] <br>
-> **Attack:** 1 × sword (1d6) <br>
-> **Move:** 90’ (30’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 12 **Alignment:** Chaotic **XP:** 10 <br>
-> 
+>
+> **Hit Dice:** 1 **Armor:** 6 [13] **To-hit:** 19 [0]<br>
+> **Attack:** 1 × sword (1d6)<br>
+> **Move:** 90’ (30’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 12 **Alignment:** Chaotic **XP:** 10
+>
 > - **Undead attributes:** completely *silent* until attacking. *Immunity:* spells that harm living creatures like poison or acid, and spells affecting the brain, such as sleep, charm, or illusions.
 
 ---
@@ -500,13 +502,13 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 {: .statblock }
 > #### Poltergeist
 > A restless spirit that haunts the old dorm room.
-> 
-> **Hit Dice:** 3 **Armor:** 5 [14] **To-hit:** 17 [+2] <br> 
-> **Attack:** 2 x throw stone (1d4) <br>
-> **Move:** 6’ (20’) flying <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 10 **Alignment:** Chaotic **XP:** 50 <br>
-> 
+>
+> **Hit Dice:** 3 **Armor:** 5 [14] **To-hit:** 17 [+2]<br>
+> **Attack:** 2 x throw stone (1d4)<br>
+> **Move:** 6’ (20’) flying<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 10 **Alignment:** Chaotic **XP:** 50
+>
 > - **Undead attributes:** completely silent until attacking. Immunity: poison, acid, or effects that harm living creatures, and spells affecting the brain, such as sleep, charm, or illusions.
 > - **Invisible:** footsteps splash in puddles of water on the floor, giving position away. -4 to attack rolls against it.
 
@@ -550,7 +552,7 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 - **Wooden chest** (wrapped in living vines and flowers, sits in the corner).
 - ***East:*** more laughter. Small, soft pink and green glowing lights flying around in the distance.
 - ***West:*** **wooden door** (covered in flowers and vines).
-- ***North:*** see note on *Northern Stairs* below.
+- ***North:*** **long staircase** (crumbled, unmarked wooden door at the bottom). See *Northern Stairs* below.
 
  ‣ **Investigating the western door:** "Alchemy Lab" written in common
 
@@ -560,7 +562,7 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 
 ‣ **The skeletons:** inanimate. One of them wears chainmail with dense flowers and vines weaving through the chain. Worthless as armor but worth 500gp.
 
-‣ **The wooden chest:** unlocked, but vines must be cut away to open. Contains: silver crown with flowers sprouting out of it (250gp), 15 gold-plated squirrel skulls (<!-- antique Bloodthorn currency, -->50gp per skull). 500 silver coins, each with a mushroom growing out of it.
+‣ **The wooden chest:** unlocked, but vines must be cut away to open. Contains: silver crown with flowers sprouting out of it (250gp), 15 gold-plated squirrel skulls (50gp per skull). 500 silver coins, each with a mushroom growing out of it.
 
 ‣ **Eating the mushrooms:** save vs poison or fall over laughing for a turn. Worth 1gp per mushroom coin, or 1sp if the mushroom is removed.
 
@@ -569,15 +571,15 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 {: .statblock }
 > #### The Pixies
 > Curious 1' tall flying humanoids. Glow pink or green in the dark. Love to play harmless pranks (tying the victim's shoelaces together, filling their pockets with flowers, etc.). Generally playful and non-aggressive, but will pull out daggers and attack if their lives are threatened.
-> 
+>
 > ‣ **Relationship to the Cellar Rats:** The Cellar Rats have made a couple of attempts to steal the Pixies' treasure, and they are now at war. When encountering the Pixies randomly or in their lair, they will attack if the party is with the Cellar Rats.
-> 
-> **Hit Dice:** 1/2* **Armor:** 5 [14] **To-hit:** 19 [0] <br>
-> **Attack:** 1 × tiny dagger (1d4) or *Pixie Curse* <br>
-> **Move:** 60’ (20’) / 150’ (50’) flying <br>
-> **Saves:** D13 W13 P13 B14 S15 <br>
-> **Morale:** 7 **Alignment:** Neutral **XP:** 6 <br>
-> 
+>
+> **Hit Dice:** 1/2* **Armor:** 5 [14] **To-hit:** 19 [0]<br>
+> **Attack:** 1 × tiny dagger (1d4) or *Pixie Curse*<br>
+> **Move:** 60’ (20’) / 150’ (50’) flying<br>
+> **Saves:** D13 W13 P13 B14 S15<br>
+> **Morale:** 7 **Alignment:** Neutral **XP:** 6
+>
 > - **Pixie Curse:** a group of five pixies can cast a curse (no attack roll). Save against spells or suffer a comical cosmetic effect (grow permanent donkey ears, rabbit teeth, etc.).
 
 ---
@@ -622,13 +624,13 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 {: .statblock }
 > #### Inside-out Snakes
 > Half the length of their inner body protrudes from their mouth. The opening of the "flesh tube" has teeth on it.
-> 
-> **Hit Dice:** 1** **Armor:** 6 [13] **To-hit:** 19 [0] <br>
-> **Attack:** 1 × bite (1d4+acid) or burrow <br>
-> **Move:** 90’ (30’) <br>
-> **Saves:** D12 W13 P14 B15 S16 <br>
-> **Morale:** 8 **Alignment:** Neutral **XP:** 16 <br>
-> 
+>
+> **Hit Dice:** 1** **Armor:** 6 [13] **To-hit:** 19 [0]<br>
+> **Attack:** 1 × bite (1d4+acid) or burrow<br>
+> **Move:** 90’ (30’)<br>
+> **Saves:** D12 W13 P14 B15 S16<br>
+> **Morale:** 8 **Alignment:** Neutral **XP:** 16
+>
 > - **Acid:** 1d4 damage per round until acid is washed off.
 > - **Burrow:** can burrow in dirt or stone, and travel underground at 1/4 speed.
 
@@ -643,7 +645,9 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 - ***West:*** **wooden door** (plain, unmarked).
 - ***East:*** **wooden door** (stuck, cracked with vines and flowers growing out of it).
 
-‣ **The stairs:** lead up to a long, torch-lit corridor. At the end of the corridor is a stone door that opens into Professor Chives' chambers. The other side of the door is concealed. **Note:** Professor Chives' chambers [is under construction]({% link The Campus/index.md %}) along with the rest of the Fürestveil campus.
+‣ **The stairs:** lead up to a long, torch-lit corridor. At the end of the corridor is a stone door that opens into Professor Chives' chambers. The other side of the door is concealed.
+
+**Note:** Professor Chives' chambers [are under construction]({% link The Campus/index.md %}) along with the rest of the Fürestveil campus.
 
 ‣ **The Glass Alembic:** is, in fact, the *Cursed Alembic*. See [The (Secret) Cause of the Demon](#the-secret-cause-of-the-demon). Breaking the alembic or removing the curse instantly releases the Demon with weakened stats (see Demon below).
 
@@ -651,17 +655,17 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 
 {: .statblock }
 > #### Professor Chives - *Lv. 5 M-U*
-> **Appearance:** 60s, white frizzy hair, large spectacles.
-> **Portrayal:** absentminded.
+> **Appearance:** 60s, white frizzy hair, large spectacles.<br>
+> **Portrayal:** absentminded.<br>
 > **Hook:** loves his cat Samson more than anything.
-> 
-> **Hit Points:** 9 **Armor:** 8 [11] (unarmored) **To-hit:** 19 [0]
-> **Attack:** 1 × dagger (1d4) or spell
-> **Move:** 120’ (40’)
-> **Attributes:** STR 5 INT 15 WIS 10 DEX 13 CON 3 CHA 11
-> **Saves:** D13 W14 P13 B16 S15
+>
+> **Hit Points:** 9 **Armor:** 8 [11] (unarmored) **To-hit:** 19 [0]<br>
+> **Attack:** 1 × dagger (1d4) or spell<br>
+> **Move:** 120’ (40’)<br>
+> **Attributes:** STR 5 INT 15 WIS 10 DEX 13 CON 3 CHA 11<br>
+> **Saves:** D13 W14 P13 B16 S15<br>
 > **Morale:** 7 **Alignment:** Neutral
-> 
+>
 > - **Spells:** Shield, Sleep, Invisibility, Continual Light, Fire Ball
 > - **Items:** *Growth Potion*, 2 *Purple Honey Potions*
 
@@ -676,18 +680,18 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 {: .statblock }
 > #### Demon
 >
->Humanoid with mosquito-like head, huge round eyes, and a long proboscis. Large knife-like claws nearly reach the floor. Stench of death. The demon will typically *screech* and then *gaze* in subsequent rounds. If the creature is not being attacked, i.e., PCs are running and there is a liquefied body, the creature will stop to consume the body and not chase the PCs.
+> Humanoid with mosquito-like head, huge round eyes, and a long proboscis. Large knife-like claws nearly reach the floor. Stench of death. The demon will typically *screech* and then *gaze* in subsequent rounds. If the creature is not being attacked, i.e., PCs are running and there is a liquefied body, the creature will stop to consume the body and not chase the PCs.
 >
-> **Hit Dice:** 9**** **Armor:** 3 [16] **To-hit:** 12 [+7]<br>
+> **Hit Dice:** 9\*\*\*\* **Armor:** 3 [16] **To-hit:** 12 [+7]<br>
 > **Attack:** 2 x claws (1d8), screech or gaze<br>
 > **Move:** 120’ (40’)<br>
 > **Saves:** D8 W9 P10 B10 S12<br>
-> **Morale:** 12 **Alignment:** Chaotic **XP:** 3700<br>
+> **Morale:** 12 **Alignment:** Chaotic **XP:** 3700
 >
-> - **Immunity**: spells that harm the living (poison, acid), mind-affecting magic (sleep, charm, illusion), and non-magical weapons. Can only be harmed by magic or silver.
+> - **Immunity:** spells that harm the living (poison, acid), mind-affecting magic (sleep, charm, illusion), and non-magical weapons. Can only be harmed by magic or silver.
 > - **Claws:** disease infected. If hit, save vs poison or die in 1d4 days unless cured by high level cleric (lv. 9 or higher).
 > - **Screech:** blood curdling. Anyone within 120' radius must save vs spells or fall on the ground screaming in pain and terror for 1d4 rounds before attempting to flee.
-> - **Gaze:** Save vs paralysis or internal body (everything but skin) liquefies; victim remains alive. This effect is permanent. Avoided by averting eyes or using a mirror (as per basilisk). Demon will devour the insides of a liquefied victim, leaving the skin behind. _Flesh to stone_ (9th-level MU or higher) reverses the effect.
+> - **Gaze:** Save vs paralysis or internal body (everything but skin) liquefies; victim remains alive. This effect is permanent. Avoided by averting eyes or using a mirror (as per basilisk). Demon will devour the insides of a liquefied victim, leaving the skin behind. _Flesh to stone_ (9th-level MU or higher) reverses the effect.
 
 #### Breaking the alembic
  If the alembic is broken (simply breaking the glass will do), the demon will immediately appear. It can no longer teleport to the demon world, effectively becoming mortal.
