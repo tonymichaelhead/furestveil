@@ -1,0 +1,9 @@
+{
+  "vault": "../../../../tonys-2nd-brain/Fürestveil",
+  "site": ".",
+  "link_map": "_link_map.json",
+  "callouts": {"note": "statblock"},
+  "strip_sections": ["TODOS"],
+  "unresolved_suffix": " (UNDER CONSTRUCTION)",
+  "images": "assets/images"
+}

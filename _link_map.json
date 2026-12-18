@@ -1,5 +1,4 @@
 {
   "Notable NPCs#The Cellar Rats": "{% link factions/cellar-rats.md %}",
-  "Faction Overview#The Moonlight Fellowship": "{% link factions/overview.md %}#the-moonlight-fellowship",
-  "Castle Locations of Interest": "{% link The Campus/index.md %}"
+  "Faction Overview#The Moonlight Fellowship": "factions/overview.md"
 }

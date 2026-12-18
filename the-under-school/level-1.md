@@ -4,7 +4,7 @@ layout: default
 parent: The Under-School
 permalink: /the-under-school/level-1
 ---
-
+{% comment %}Generated from the Obsidian note "The Under-School Lv. 1" by convert_jekyll.py. Edit the note, not this page: changes here are overwritten.{% endcomment %}
 [![Click for fullscreen](/assets/images/underschool-lv1-DM.png)](/assets/images/underschool-lv1-DM.png)
 *1 tile = 5x5'*
 
@@ -397,8 +397,6 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 
 ‣ **The corpse:** is a cultist. Wears a fake golden skull ring with painted-in blood under the eyes (worthless).
 
-
-
 ---
 
 ### 15. The Classroom
@@ -423,7 +421,6 @@ Unaware of the party's presence, and will ignore any attempts made by the party 
 ‣ **If the wine is drunk:** the seal temporarily disappears and the door leading into **Area 17** "Tapestry" pops open. Roll on the *Wine Effects* table. Any subsequent drinks will not affect the same drinker until the dungeon is exited and the effects wear off.
 
 ‣ **If the goblet is removed:** A new one will appear in its place a day later. The brass goblet itself is worthless.
-
 
 | 1d6 | Wine Effects                              |
 | --- | ----------------------------------------- |
