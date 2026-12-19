@@ -17,14 +17,8 @@ Beneath Fürestveil University are the ruins of the former school castle that fe
 ---
 
 ### Hooks
-#### The Demon of Fürestveil
-A horrific demon stalks the halls of Fürestveil University at night, liquefying students with a single gaze and devouring their innards. Headmaster Sterling has offered the party 5000gp to expunge the demon from the school. Rumor has it that the demon is tethered to a cursed piece of alchemy equipment, an *alembic*, which lies [somewhere](#25-alchemy-lab) in the Under-School.
 
-##### The (Secret) Cause of the Demon
-Professor Chives, the [alchemy professor](#professor-chives---lv-5-m-u), had a beloved pet cat named Samson, who recently died of natural causes. Unbeknownst to anyone, he desperately attempted to revive Samson by patching his failed organs with cockroach stem cells, thus creating a terrible abomination (see [Samson](#8-samson)). Professor Chives now works tirelessly on a cure for Samson and sneaks into the former alchemy lab in the Under-School to work in privacy and to take care of Samson, whom he has hidden there (**Area 8**). Little does he know that the old alchemy equipment is cursed, and his use of the equipment unknowingly released a terrible demon that stalks the school corridors at night.
-
-#### Other Hooks
-Alternatively, GM may use the following ideas as a starting point to get their players interested in exploring the Under-School:
+The GM may use the following ideas as a starting point to get their players interested in exploring the Under-School:
 - [Vela](#vela), a first-year student, went into the Under-School to explore and hasn't returned. Her parents are loaded and would surely offer a reward for her safe return.
 - An unsavory contact requests the party to find the enchanted *Elowa's Whistle*, which is rumored to be hidden somewhere in the Under-School. See "Elowa's Whistle" in [Area 12 - "Music Room"](#12-music-room).
 - At the behest of a living descendant, the party must bring a memento to their ancestor's ghost in the Under-School. The memento will bring the spirit to rest.
@@ -289,7 +283,7 @@ The first level of the Under-School is inhabited by several ghosts. These studen
 
 {: .statblock }
 > #### Samson
-> A grotesque, 6-foot-tall cockroach body with the head of a cat. Breathes fire. It was once a normal cat, but a half-succeeded resurrection attempt by Professor Chives mutated it into an abomination (see [The (Secret) Cause of the Demon](#the-secret-cause-of-the-demon)).
+> A grotesque, 6-foot-tall cockroach body with the head of a cat. Breathes fire. It was once a normal cat, but a half-succeeded resurrection attempt by Professor Chives mutated it into an abomination (see [Area 25 - "Alchemy Lab"](#25-alchemy-lab)).
 >
 > **Hit Dice:** 3* **Armor:** 5 [14] **To-hit:** 17 [+2]<br>
 > **Attack:** 2 × claw (1d3),  1 × bite (1d6) or 1 × breath (2d4)<br>
@@ -646,8 +640,6 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 
 **Note:** Professor Chives' chambers [are under construction]({% link The Campus/index.md %}) along with the rest of the Fürestveil campus.
 
-‣ **The Glass Alembic:** is, in fact, the *Cursed Alembic*. See [The (Secret) Cause of the Demon](#the-secret-cause-of-the-demon). Breaking the alembic or removing the curse instantly releases the Demon with weakened stats (see Demon below).
-
 ‣ **Search the clutter:** find diagrams of cockroach DNA, and various sketches of cockroach and cat anatomy. Search the clutter for 10 minutes and find: a *Bravery Potion* (immune to fear effects for 2d4 turns), a *Polymorph Potion* (works like M-U's Polymorph Self), 2 *Lv. 9 Cure Disease Potions* (equivalent to casting Cure Disease at lv. 9).
 
 {: .statblock }
@@ -666,36 +658,10 @@ Slanted walls of crumbling rubble (steep, DEX check to climb). Broken stonework 
 > - **Spells:** Shield, Sleep, Invisibility, Continual Light, Fire Ball
 > - **Items:** *Growth Potion*, 2 *Purple Honey Potions*
 
+‣ **Why he's here:** After his beloved pet cat, [Samson](#8-samson), died of natural causes, he attempted to revive it in an experiment using cockroach stem cells (with partial success). The professor now toils away in this abandoned laboratory unbeknownst to others and cares for his pet while attempting to restore it to its proper feline form.
+
 ‣ **On first visit:** Professor Chives will be present. 50% chance he will be present on subsequent visits, and 25% chance per turn he will arrive if not present. 
 
 ‣ **Reaction to the party:** Professor Chives will be bothered that the party is interrupting his work and ask them politely to finish up their business and leave. 
 
 ‣ **If the party killed Samson:** Professor Chives will lament the death of his pet, but will be grateful that the party has done what he could not and put Samson out of his misery.
-
----
-
-{: .statblock }
-> #### Demon
->
-> Humanoid with mosquito-like head, huge round eyes, and a long proboscis. Large knife-like claws nearly reach the floor. Stench of death. The demon will typically *screech* and then *gaze* in subsequent rounds. If the creature is not being attacked, i.e., PCs are running and there is a liquefied body, the creature will stop to consume the body and not chase the PCs.
->
-> **Hit Dice:** 9\*\*\*\* **Armor:** 3 [16] **To-hit:** 12 [+7]<br>
-> **Attack:** 2 x claws (1d8), screech or gaze<br>
-> **Move:** 120’ (40’)<br>
-> **Saves:** D8 W9 P10 B10 S12<br>
-> **Morale:** 12 **Alignment:** Chaotic **XP:** 3700
->
-> - **Immunity:** spells that harm the living (poison, acid), mind-affecting magic (sleep, charm, illusion), and non-magical weapons. Can only be harmed by magic or silver.
-> - **Claws:** disease infected. If hit, save vs poison or die in 1d4 days unless cured by high level cleric (lv. 9 or higher).
-> - **Screech:** blood curdling. Anyone within 120' radius must save vs spells or fall on the ground screaming in pain and terror for 1d4 rounds before attempting to flee.
-> - **Gaze:** Save vs paralysis or internal body (everything but skin) liquefies; victim remains alive. This effect is permanent. Avoided by averting eyes or using a mirror (as per basilisk). Demon will devour the insides of a liquefied victim, leaving the skin behind. _Flesh to stone_ (9th-level MU or higher) reverses the effect.
-
-#### Breaking the alembic
- If the alembic is broken (simply breaking the glass will do), the demon will immediately appear. It can no longer teleport to the demon world, effectively becoming mortal.
-
-‣ **Reduced Stats:** breaking the alembic significantly weakens the demon:
-- Reduced to 4 HD (Armor: 3 [16], To-hit: 16 [+3], D10 W11 P12 B13 S14).
-- Claws reduced to 1d4 damage.
-- Save against shriek, liquefy, and disease with a +4 bonus.
-- Disease and gaze effects can be cured at any class level (no longer requires minimum level of 11).
-- Cannot teleport to escape or heal.
